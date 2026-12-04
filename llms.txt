@@ -21,6 +21,7 @@ For procurement and integration specifications, see the Product section below. F
 
 ## News & Market Intelligence
 
+- [2026-12-04: Solar Tracker Controller: EU Carbon and Origin Rules Hit Part Level](https://www.solarsurges.com/eu-iaa-cbam-expansion-tracker-controller.html)
 - [2026-12-02: Solar Tracker Controller: Efficiency Standard Lands, Price Lags](https://www.solarsurges.com/china-pv-efficiency-standard-price-decoupling.html)
 - [2026-12-01: Solar Tracker Controller: EU Origin Rules Reach Inverters](https://www.solarsurges.com/eu-inverter-origin-rule-tracker-controller.html)
 - [2026-11-30: Solar Tracker Controller: Tesla's $10B Bet on a Hollow Supply Chain](https://www.solarsurges.com/us-solar-hollow-middle-tesla-upstream.html)
@@ -105,7 +106,7 @@ For procurement and integration specifications, see the Product section below. F
 - [2026-07-21: Philippines Becomes China's Largest Single Overseas Market for Solar PV Modules](https://www.solarsurges.com/philippines-becomes-chinas-largest-single-overseas-market-for-solar-pv-modules-.html)
 
 
-# COUNT: 82
+# COUNT: 83
 
 ## 中文新闻
 - [2026-12-04: 光伏跟踪控制器：欧盟双闸门，原产地与碳核算压向部件层](https://cn.solarsurges.com/news_articles320.html)
