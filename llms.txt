@@ -109,6 +109,7 @@ For procurement and integration specifications, see the Product section below. F
 # COUNT: 83
 
 ## 中文新闻
+- [2026-12-07: 光伏跟踪控制器：美国 232 生效首周，真问题不是关税，是没有硅片厂](https://cn.solarsurges.com/news_articles321.html)
 - [2026-12-04: 光伏跟踪控制器：欧盟双闸门，原产地与碳核算压向部件层](https://cn.solarsurges.com/news_articles320.html)
 - [2026-12-02: 光伏跟踪控制器：能效强标落地，硅料价格为何没跟上](https://cn.solarsurges.com/news_articles319.html)
 - [2026-12-01: 光伏跟踪控制器：欧盟原产地审查上溯至逆变器](https://cn.solarsurges.com/news_articles318.html)
