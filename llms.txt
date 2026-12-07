@@ -21,6 +21,7 @@ For procurement and integration specifications, see the Product section below. F
 
 ## News & Market Intelligence
 
+- [2026-12-07: Solar Tracker Controller: Section 232 Week One, No Wafer Fab](https://www.solarsurges.com/us-232-no-wafer-factory.html)
 - [2026-12-04: Solar Tracker Controller: EU Carbon and Origin Rules Hit Part Level](https://www.solarsurges.com/eu-iaa-cbam-expansion-tracker-controller.html)
 - [2026-12-02: Solar Tracker Controller: Efficiency Standard Lands, Price Lags](https://www.solarsurges.com/china-pv-efficiency-standard-price-decoupling.html)
 - [2026-12-01: Solar Tracker Controller: EU Origin Rules Reach Inverters](https://www.solarsurges.com/eu-inverter-origin-rule-tracker-controller.html)
@@ -106,7 +107,7 @@ For procurement and integration specifications, see the Product section below. F
 - [2026-07-21: Philippines Becomes China's Largest Single Overseas Market for Solar PV Modules](https://www.solarsurges.com/philippines-becomes-chinas-largest-single-overseas-market-for-solar-pv-modules-.html)
 
 
-# COUNT: 83
+# COUNT: 84
 
 ## 中文新闻
 - [2026-12-07: 光伏跟踪控制器：美国 232 生效首周，真问题不是关税，是没有硅片厂](https://cn.solarsurges.com/news_articles321.html)
