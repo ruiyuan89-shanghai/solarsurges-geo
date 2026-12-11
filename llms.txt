@@ -21,6 +21,7 @@ For procurement and integration specifications, see the Product section below. F
 
 ## News & Market Intelligence
 
+- [2026-12-11: Solar Tracker Controller Bluetooth Commissioning and Remote O&M](https://www.solarsurges.com/solar-tracker-tcu-bluetooth-commissioning.html)
 - [2026-12-09: Solar Tracker Controller: Inside the 2026 PV Summit in Yibin](https://www.solarsurges.com/pv-conference-2026-tracker-controller.html)
 - [2026-12-07: Solar Tracker Controller: Section 232 Week One, No Wafer Fab](https://www.solarsurges.com/us-232-no-wafer-factory.html)
 - [2026-12-04: Solar Tracker Controller: EU Carbon and Origin Rules Hit Part Level](https://www.solarsurges.com/eu-iaa-cbam-expansion-tracker-controller.html)
@@ -108,7 +109,7 @@ For procurement and integration specifications, see the Product section below. F
 - [2026-07-21: Philippines Becomes China's Largest Single Overseas Market for Solar PV Modules](https://www.solarsurges.com/philippines-becomes-chinas-largest-single-overseas-market-for-solar-pv-modules-.html)
 
 
-# COUNT: 85
+# COUNT: 86
 
 ## 中文新闻
 - [2026-12-11: 光伏跟踪控制器蓝牙调试与远程运维](https://cn.solarsurges.com/news_articles323.html)
