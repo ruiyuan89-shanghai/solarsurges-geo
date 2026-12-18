@@ -115,6 +115,7 @@ For procurement and integration specifications, see the Product section below. F
 # COUNT: 89
 
 ## 中文新闻
+- [2026-12-18: 光伏跟踪控制器 2026 年终盘点：价值正在流向控制层](https://cn.solarsurges.com/news_articles326.html)
 - [2026-12-16: 光伏跟踪控制器：2026 中国光伏年度复盘与 2027 展望](https://cn.solarsurges.com/news_articles325.html)
 - [2026-12-15: 光伏跟踪控制器：欧盟 IAA 表决过关，谈判授权启动](https://cn.solarsurges.com/news_articles324.html)
 - [2026-12-11: 光伏跟踪控制器蓝牙调试与远程运维](https://cn.solarsurges.com/news_articles323.html)
