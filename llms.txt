@@ -21,6 +21,7 @@ For procurement and integration specifications, see the Product section below. F
 
 ## News & Market Intelligence
 
+- [2026-12-21: China Solar Tracker 2026: From Sun-Chasing to Price-Chasing](https://www.solarsurges.com/china-solar-tracker-2026-tracking-the-price-curve.html)
 - [2026-12-18: Solar Tracker Controller 2026: Value Shifts to the Control Layer](https://www.solarsurges.com/solar-tracker-controller-2026-year-in-review.html)
 - [2026-12-16: Solar Tracker Controller: 2026 China PV Review and 2027 Outlook](https://www.solarsurges.com/china-pv-annual-review-2026-tracker-controller.html)
 - [2026-12-15: Solar Tracker Controller: EU IAA Clears Vote, Wins Talks Mandate](https://www.solarsurges.com/eu-iaa-committee-vote-tracker-controller.html)
@@ -112,7 +113,7 @@ For procurement and integration specifications, see the Product section below. F
 - [2026-07-21: Philippines Becomes China's Largest Single Overseas Market for Solar PV Modules](https://www.solarsurges.com/philippines-becomes-chinas-largest-single-overseas-market-for-solar-pv-modules-.html)
 
 
-# COUNT: 89
+# COUNT: 90
 
 ## 中文新闻
 - [2026-12-18: 光伏跟踪控制器 2026 年终盘点：价值正在流向控制层](https://cn.solarsurges.com/news_articles326.html)
